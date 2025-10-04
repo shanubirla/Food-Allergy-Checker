@@ -1,0 +1,15 @@
+# Ignore Python virtual environments
+venv/
+venv311/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore environment/config files
+.env
+
+# Ignore logs
+*.log
